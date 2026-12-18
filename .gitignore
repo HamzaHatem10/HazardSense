@@ -1,0 +1,24 @@
+# Python environment and caches
+ml/.venv/
+__pycache__/
+*.pyc
+
+# Datasets (several GB; re-download with ml/download_all.cmd).
+# Only the round 3 near-duplicate list is kept, so prepare_dataset.py gives the same split.
+ml/datasets/*
+!ml/datasets/raw/
+ml/datasets/raw/*
+!ml/datasets/raw/round3_duplicates.json
+
+# Database: user accounts, sessions and captured pictures (created by the AI server on first run)
+ml/hazardsense.db
+ml/hazardsense.db-*
+
+# Training checkpoints: only each round's best.pt is kept
+ml/runs/**/last.pt
+ml/runs/**/epoch*.pt
+
+# Logs, local tool settings, Office lock files
+*.log
+.claude/
+~$*

@@ -1,0 +1,115 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-navy: #1F3864;
+  --color-on-navy: #FFFFFF;
+  --color-safety-orange: #C55A11;
+  --color-on-safety-orange: #0C0C0C;
+
+  --color-severity-low: #1D4ED8;
+  --color-on-severity-low: #FFFFFF;
+  --color-severity-low-container: #DBEAFE;
+  --color-on-severity-low-container: #1E3A8A;
+
+  --color-severity-medium: #A16207;
+  --color-on-severity-medium: #FFFFFF;
+  --color-severity-medium-container: #FEF3C7;
+  --color-on-severity-medium-container: #713F12;
+
+  --color-severity-high: #C55A11;
+  --color-on-severity-high: #0C0C0C;
+  --color-severity-high-container: #FFEDD5;
+  --color-on-severity-high-container: #7C2D12;
+
+  --color-severity-critical: #DC2626;
+  --color-on-severity-critical: #FFFFFF;
+  --color-severity-critical-container: #FEE2E2;
+  --color-on-severity-critical-container: #7F1D1D;
+
+  --color-compliant: #15803D;
+  --color-on-compliant: #FFFFFF;
+  --color-compliant-container: #DCFCE7;
+  --color-on-compliant-container: #14532D;
+
+  --color-light-primary: #1F3864;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #DCE5F5;
+  --color-light-on-primary-container: #112240;
+  --color-light-secondary: #C55A11;
+  --color-light-on-secondary: #0C0C0C;
+  --color-light-secondary-container: #FFEDD5;
+  --color-light-on-secondary-container: #7C2D12;
+  --color-light-error: #DC2626;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FEE2E2;
+  --color-light-on-error-container: #7F1D1D;
+
+  --color-light-background: #F5F7FA;
+  --color-light-on-background: #111827;
+  --color-light-surface: #F5F7FA;
+  --color-light-surface-dim: #E5E9F0;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F1F4F9;
+  --color-light-surface-container: #E8EDF4;
+  --color-light-surface-container-high: #DCE3EE;
+  --color-light-surface-container-highest: #CFD8E6;
+  --color-light-on-surface: #111827;
+  --color-light-surface-variant: #E5E7EB;
+  --color-light-on-surface-variant: #4B5563;
+  --color-light-outline: #6B7280;
+  --color-light-outline-variant: #D1D5DB;
+  --color-light-inverse-surface: #1F2937;
+  --color-light-inverse-on-surface: #F9FAFB;
+  --color-light-inverse-primary: #93B4E8;
+
+  --color-dark-primary: #93B4E8;
+  --color-dark-on-primary: #0F1E38;
+  --color-dark-primary-container: #1F3864;
+  --color-dark-on-primary-container: #DCE5F5;
+  --color-dark-secondary: #FDBA74;
+  --color-dark-on-secondary: #431407;
+  --color-dark-secondary-container: #9A3412;
+  --color-dark-on-secondary-container: #FFEDD5;
+  --color-dark-error: #FCA5A5;
+  --color-dark-on-error: #450A0A;
+  --color-dark-error-container: #991B1B;
+  --color-dark-on-error-container: #FEE2E2;
+
+  --color-dark-background: #0B1220;
+  --color-dark-on-background: #F3F4F6;
+  --color-dark-surface: #0B1220;
+  --color-dark-surface-dim: #070C16;
+  --color-dark-surface-bright: #1E293B;
+  --color-dark-surface-container-lowest: #070C16;
+  --color-dark-surface-container-low: #111827;
+  --color-dark-surface-container: #182234;
+  --color-dark-surface-container-high: #222E44;
+  --color-dark-surface-container-highest: #2C3B55;
+  --color-dark-on-surface: #F3F4F6;
+  --color-dark-surface-variant: #374151;
+  --color-dark-on-surface-variant: #D1D5DB;
+  --color-dark-outline: #9CA3AF;
+  --color-dark-outline-variant: #374151;
+  --color-dark-inverse-surface: #F3F4F6;
+  --color-dark-inverse-on-surface: #111827;
+  --color-dark-inverse-primary: #1F3864;
+
+  --font-display: "Plus Jakarta Sans", "IBM Plex Sans Arabic", sans-serif;
+  --font-headline: "Plus Jakarta Sans", "IBM Plex Sans Arabic", sans-serif;
+  --font-title: "Plus Jakarta Sans", "IBM Plex Sans Arabic", sans-serif;
+  --font-body: "Plus Jakarta Sans", "IBM Plex Sans Arabic", sans-serif;
+  --font-label: "Plus Jakarta Sans", "IBM Plex Sans Arabic", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer base {
+  html[dir="rtl"] body {
+    font-family: "IBM Plex Sans Arabic", "Plus Jakarta Sans", sans-serif;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
